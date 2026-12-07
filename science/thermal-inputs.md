@@ -32,7 +32,7 @@ W_s=\sum_t \Pr(S'=t\mid S=s)\,
  \sigma_{LMR}^{s,t}\otimes |t\rangle\langle t|_{S'} .
 ```
 
-The conditional state $`\sigma_{LMR}^{s,t}`$ averages over the internal hidden labels. A product of positive stochastic matrices retains the terminal factor's entrywise floor, and averaging preserves the block spectral floor. Thus $`W_s\ge p I_{LMRS'}`$. Let $`W_{s,LM}=\operatorname{Tr}_{RS'}W_s`$ and let $`\kappa_{RS'}`$ be the normalized identity. Then
+The conditional state $`\sigma_{LMR}^{s,t}`$ averages over the internal hidden labels. A product of positive stochastic matrices retains the terminal factor's entrywise floor, and averaging preserves the block spectral floor. Thus $`W_s\ge p I_{LMRS'}`$. Let $`W_{s,LM}=\mathrm{Tr}_{RS'}W_s`$ and let $`\kappa_{RS'}`$ be the normalized identity. Then
 
 ```math
 W_s\ge p\,W_{s,LM}\otimes\kappa_{RS'}.
@@ -73,7 +73,7 @@ Conditional on a sector string, the Gibbs state is a product over independent bo
 
 ```math
 \prod_i W_i(u_i,u_{i+1})\prod_i a_i(u_i),\qquad
-W_i(u,v)=\operatorname{Tr}e^{-\beta h_{i,i+1}^{u,v}}.
+W_i(u,v)=\mathrm{Tr}e^{-\beta h_{i,i+1}^{u,v}}.
 ```
 
 Here $`a_i`$ is the remaining on-site partition function, including the dimension of any unused boundary factors. With $`m_0=e^{-\beta J}`$ and $`M_0=d^2 e^{\beta J}`$, the bond weights lie in $`[m_0,M_0]`$ and the site weights in $`[m_0,d e^{\beta J}]`$.
