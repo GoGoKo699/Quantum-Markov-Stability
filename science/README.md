@@ -1,6 +1,6 @@
 # Scientific account
 
-The question is whether bounded-depth local quantum channels can create long-range conditional dependence from a full-rank product input. The result gives a uniform exponential bound for every faithful circuit in the stated one-dimensional model. It places the input and channel spectral assumptions directly in the preparation, so the conclusion does not depend on a guessed effective Hamiltonian or an assumed recovery circuit.
+The question is whether bounded-depth local quantum channels can create long-range conditional dependence from full-rank physical preparations. The uniform exponential bounds cover both product inputs and one-dimensional finite-temperature commuting Gibbs states under the stated gate conditions. It places the input and channel spectral assumptions directly in the preparation, so the conclusion does not depend on a guessed effective Hamiltonian or an assumed recovery circuit.
 
 ## Connected route
 
@@ -8,7 +8,8 @@ The question is whether bounded-depth local quantum channels can create long-ran
 2. [Resource contraction](contraction.md) isolates the standard conditional-information mechanism. Its direct proof uses a mixture with identical emitted marginals; it does not assume generic convexity of CMI. The internal-channel formulation identifies the inherited Doeblin result.
 3. [Causal regrouping](circuit-regrouping.md) works with the structural gate dependency graph. Ancestor-closed local subcircuits prepare independent block resources; all remaining operations occupy disjoint boundary strips. Uniform faithfulness gives their resource spectral floor.
 4. [Spatial decay](spatial-decay.md) iterates the resource contraction, proves a cut area bound for small buffers, absorbs partial cells and derives the two-sided shielding inequality. It also explains finite boundaries and infinite lines.
-5. [Examples and boundaries](examples-and-limits.md) derives usable faithfulness floors and interprets what uniform finite Markov length does and does not imply.
+5. [Commuting Gibbs inputs](thermal-inputs.md) adds a hidden classical label to the retained quantum memory and proves a contraction that forgets both while keeping the emitted conditioning marginal fixed.
+6. [Examples and boundaries](examples-and-limits.md) derives usable faithfulness floors and interprets what uniform finite Markov length does and does not imply.
 
 ## Proof dependencies
 

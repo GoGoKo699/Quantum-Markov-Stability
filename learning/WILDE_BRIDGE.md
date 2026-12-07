@@ -271,6 +271,15 @@ This completes the connections to [M29](MILESTONES.md#m29) and [M30](MILESTONES.
 | Internal channel versus whole emitted output | Locates the strict contraction where the proof actually needs it |
 | Open or infinite one-dimensional line | Supplies the spatial ordering and geometry used in the construction |
 
-Individual full rank without a common lower bound does not provide a uniform length. Rank loss invalidates this guarantee but need not cause a divergence: complete reset can produce a product state. Interacting initial Gibbs states, shared unmodeled environments, postselection, rings, and exact extensive continuous-time dynamics change hypotheses used in the proof. Their status is explained in [examples and boundaries](../science/examples-and-limits.md), rather than inferred from the present result.
+Individual full rank without a common lower bound does not provide a uniform length. Rank loss invalidates this guarantee but need not cause a divergence: complete reset can produce a product state. The correlated-input extension covers commuting Gibbs chains by introducing hidden labels in the proof. Noncommuting initial Gibbs states, shared unmodeled environments, postselection, rings and exact extensive continuous-time dynamics change hypotheses used in the proof. Their status is explained in [examples and boundaries](../science/examples-and-limits.md), rather than inferred from the present result.
 
 The complete scientific route is [model](../science/model.md) → [resource contraction](../science/contraction.md) and [causal regrouping](../science/circuit-regrouping.md) → [spatial decay](../science/spatial-decay.md). The [related-work account](../references/comparison.md) identifies inherited ingredients and the precise preparation-level consequence.
+
+
+## From product to commuting Gibbs inputs
+
+A Gibbs chain has interacting sector weights. Introduce one hidden label on each bond by factoring its positive transfer matrix into two positive matrices. Adjacent hidden labels then fix a strictly positive conditional distribution on the physical sector. The physical bond states can still be entangled. A faithful local replacement map prepares those normalized bond states once the sectors are represented.
+
+At a coarse boundary, keep both the outgoing qudit strip and the hidden label in the mathematical memory. Wilde’s conditional entropy and data-processing rules apply to their joint register. For each incoming label the positive resource component replaces both memories while preserving the part of the fresh resource that is emitted. The replacement and remainder produce the same conditioned marginal. This is the equality needed in the earlier averaging argument.
+
+For [M27](MILESTONES.md#m27), reproduce the factorization and confirm that the thermal bond is positive and full rank even when its partial transpose has a negative eigenvalue. For [M30](MILESTONES.md#m30), show why a final reset may be moved to emission and why resetting before preparing Bell links changes the permitted circuit. See the [thermal proof](../science/thermal-inputs.md) and [finite checks](../verification/README.md#commuting-gibbs-and-hidden-memory-checks).

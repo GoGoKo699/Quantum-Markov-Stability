@@ -214,7 +214,7 @@ The same factor converts mutual information, CMI, and relative entropy. Multipli
 
 **Central question:** Which combination of preparation, locality, and information assumptions is needed for a finite Markov length?
 
-**Understanding target:** State the problem using uniformly full-rank product inputs, uniformly faithful finite-depth local circuits, and exponential CMI decay across a buffer. Explain why a finite causal cone for ordinary observables does not by itself establish that conditional-information conclusion.
+**Understanding target:** State the problem using uniformly full-rank product inputs, uniformly faithful finite-depth local circuits, and exponential CMI decay across a buffer. Contrast the product preparation with the correlated Gibbs setting developed in M27. Explain why a finite causal cone for ordinary observables does not by itself establish that conditional-information conclusion.
 
 **Dependencies and story role:** M01–M11. This is the background synthesis: the individual objects and inequalities now form the complete setting of the theorem.
 
@@ -456,13 +456,13 @@ The same factor converts mutual information, CMI, and relative entropy. Multipli
 
 **Central question:** Which familiar physical preparations satisfy the theorem with uniform constants?
 
-**Understanding target:** Apply the assumptions to maximally mixed and noninteracting thermal inputs, unitary gates, amplitude damping bounded away from complete reset, arbitrary sufficiently diamond-close channels, and finite-time bounded local Lindblad gates. Identify the local spectral floor supplied in each case.
+**Understanding target:** Apply the assumptions to maximally mixed and noninteracting thermal inputs, unitary gates, amplitude damping bounded away from complete reset, arbitrary sufficiently diamond-close channels, and finite-time bounded local Lindblad gates. Identify the local spectral floor supplied in each case. For a commuting Gibbs chain, find the conditional site floor from the positive sector factorization and the gate floor from the bond replacement.
 
 **Dependencies and story role:** M03–M05, M20, and M26. This connects the abstract uniform theorem to concrete coherent and dissipative circuit families.
 
 **Conceptual connection:** Stability is controlled by preparation and faithfulness floors, rather than by unitality or a blanket requirement that every gate be weak.
 
-**Source pointers:** Wilde §§4.4–4.7 for state and channel foundations; the local Lindblad estimate is supplied by the project. Project: [examples and their explicit bounds](../science/examples-and-limits.md).
+**Source pointers:** Wilde §§4.4–4.7 for state and channel foundations; the local Lindblad estimate is supplied by the project. Project: [examples and their explicit bounds](../science/examples-and-limits.md) and [thermal sector preparations](../science/thermal-inputs.md#commuting-nearest-neighbor-gibbs-states).
 
 <a id="m28"></a>
 
@@ -488,7 +488,7 @@ The same factor converts mutual information, CMI, and relative entropy. Multipli
 
 **Central question:** Which stronger conclusions would require additional science?
 
-**Understanding target:** Distinguish a full-rank preparation theorem from a criterion on arbitrary output marginals, a fixed-depth circuit from an extensive continuous-time limit, and an unconditional CPTP process from postselection or an unmodeled shared environment. Explain why rank loss can invalidate the guarantee without being sufficient for a divergence.
+**Understanding target:** Distinguish a full-rank preparation theorem from a criterion on arbitrary output marginals, a fixed-depth circuit from an extensive continuous-time limit, and an unconditional CPTP process from postselection or an unmodeled shared environment. Use the Bell-measurement record to contrast an intermediate pure reset and a trailing on-site reset. Explain why rank loss can invalidate the guarantee without being sufficient for a divergence.
 
 **Dependencies and story role:** M04, M10, M12, and M25–M28. This integrates the theorem's load-bearing assumptions with its physical interpretation.
 
@@ -504,7 +504,7 @@ The same factor converts mutual information, CMI, and relative entropy. Multipli
 
 **Central question:** What is the complete scientific reason a uniformly faithful finite-depth preparation has finite Markov length?
 
-**Understanding target:** Give a connected account from causal regrouping to independent full-rank resources, internal conditional contraction, spatial iteration, and the uniform theorem. Separate textbook foundations, inherited Doeblin and sequential-channel results, and the circuit consequence established here. Explain how the exact example and finite checks support understanding while the analytical proof supplies the general conclusion.
+**Understanding target:** Give a connected account from causal regrouping to full-rank resources, conditional contraction, spatial iteration and the uniform theorem. Explain why the correlated Gibbs proof tracks both the hidden label and the physical memory and replaces both in the forgetful branch. Separate textbook foundations, inherited Doeblin and sequential-channel results, and the circuit consequence established here. Explain how the exact example and finite checks support understanding while the analytical proof supplies the general conclusion.
 
 **Dependencies and story role:** M12, M16, M18, M20, and M23–M29. This is the narrative synthesis and the global understanding target of the map.
 

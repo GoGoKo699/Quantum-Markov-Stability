@@ -130,3 +130,18 @@ for arbitrarily large parameter values. That coefficient can be extremely small;
 The checks do not cover periodic rings, higher-dimensional lattices, global shared gate randomness, postselection, correlated inputs, or an exact extensive continuous-time limit. Those cases are outside the stated model.
 
 See [audit.md](audit.md) for the mathematical boundary-case audit and its limitations.
+
+## Commuting Gibbs and hidden memory checks
+
+Run both scripts with the same NumPy dependency as the product-state verifier.
+
+```bash
+OPENBLAS_NUM_THREADS=1 python verification/check_thermal_gibbs.py
+OPENBLAS_NUM_THREADS=1 python verification/check_hidden_contraction.py
+```
+
+The Gibbs check uses a three-site chain with local dimension five. Each site has a four-dimensional sector and a one-dimensional sector. The two neighboring quantum terms commute and the calculation uses inverse temperature 2.1. It compares the hidden-sector and conditional-bond preparation to a dense Hermitian eigensolver for the combined Hamiltonian. The maximum entry discrepancy is about $`4.1\times10^{-16}`$. One conditional two-qubit Gibbs bond has a partial-transpose eigenvalue about $`-0.413`$, confirming that the tested state includes a nonseparable bond. The smallest observed eigenvalue of a bond replacement map's image of the identity is about $`0.0270`$.
+
+The second script checks 40 seeded instances with hidden and quantum memory, both before and after a final complete reset on an emitted qubit. The two branches' emitted marginals agree to about $`5.6\times10^{-17}`$, and the computed conditional information satisfies the derived bound in every case. The negative control gives different emitted marginals to the two branches. For a uniform bit and a fair branch variable, it emits their parity and retains the branch variable. Each branch separately has zero conditional information for the retained variable. The averaged conditional information is $`\log 2`$ nats. This isolates why the common emitted marginal is necessary for the averaging step.
+
+These examples check finite matrix identities and selected channels. The theorem for uniform families and spatial limits follows from the proof.
