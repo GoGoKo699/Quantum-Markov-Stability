@@ -87,3 +87,17 @@ Vittorio Gorini, Andrzej Kossakowski, and E. C. G. Sudarshan, **“Completely po
 - [Publisher DOI](https://doi.org/10.1063/1.522979)
 - Reviewed: publisher bibliographic record and abstract, which identifies the finite-dimensional completely positive semigroup generator characterization.
 - Used for: the standard generator form in the local Lindblad-gate example in [examples-and-limits.md](../science/examples-and-limits.md). The quantitative faithfulness estimate displayed there is derived in the repository; it is not presented as a quoted theorem from this paper.
+
+## BV05
+
+Sergey Bravyi and Mikhail Vyalyi, **“Commutative version of the local Hamiltonian problem and common eigenspace problem.”** *Quantum Information and Computation* **5**, 187–215 (2005).
+
+- [Versioned source](https://arxiv.org/abs/quant-ph/0308021) and [published PDF](https://www.rintonpress.com/xqic5/qic-5-3/187-215.pdf).
+- Used for the matrix algebra decomposition underlying the direct sum of left, right and spectator tensor factors. The shared-site construction is given directly in the thermal proof.
+
+## KYL26
+
+Andrew D. Kim, Tai Hsuan Yang and Jong Yeon Lee, **“High-temperature Gibbs states are uniformly Markovian and trivial.”** arXiv:2611.26626v1 (2026).
+
+- [Versioned source](https://arxiv.org/abs/2611.26626v1).
+- Checked the abstract and indexed discussion of independent on-site CPTP maps and the conjectural weak overlapping-circuit extension. These comparisons do not rely on an uninspected proof of that extension.

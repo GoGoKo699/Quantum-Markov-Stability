@@ -2,7 +2,7 @@
 
 We consider spatial conditional mutual information in states prepared by local quantum channels on a one-dimensional line. The input is a product of uniformly full-rank states. The channels may be coherent, nonunital, and strongly dissipative, subject to a uniform condition that they preserve full rank.
 
-The proof uses established conditional data-processing and sequential-channel arguments. Its circuit construction and the quantitative spatial bounds are developed in [circuit-regrouping.md](circuit-regrouping.md), [contraction.md](contraction.md), and [spatial-decay.md](spatial-decay.md).
+The [correlated-input theorem](thermal-inputs.md) extends this product-state result to finite-temperature commuting Gibbs chains. The proof below uses established conditional data-processing and sequential-channel arguments. Its circuit construction and the quantitative spatial bounds are developed in [circuit-regrouping.md](circuit-regrouping.md), [contraction.md](contraction.md), and [spatial-decay.md](spatial-decay.md).
 
 ## 1. Sites, gates, and depth
 
@@ -195,7 +195,7 @@ Full rank is used as a preparation condition. The theorem is not a statement tha
 
 ## 6. Limits of the conclusion
 
-The theorem is for open or infinite one-dimensional lines. Periodic closure, higher-dimensional geometries, correlated initial Gibbs states, postselected trajectories, and exact extensive continuous-time dynamics require separate arguments.
+The theorem is for open or infinite one-dimensional lines. The [thermal theorem](thermal-inputs.md) supplies a separate argument for correlated commuting Gibbs states. Periodic closure, higher-dimensional geometries, postselection and exact extensive continuous-time dynamics remain outside both results.
 
 Uniformity matters. A sequence of individually faithful gates can have $`\inf_g\lambda_{\min}(\Phi_g(I))=0`$; the theorem then supplies no uniform Markov-length bound.
 

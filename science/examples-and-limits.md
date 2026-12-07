@@ -19,7 +19,7 @@ and each on-site energy width is at most $`W`$, then
 \lambda_{\min}(\rho_x)\geq\frac{e^{-\beta W}}{d}.
 ```
 
-Indeed, the largest and smallest Boltzmann weights differ by at most $`e^{\beta W}`$, and the partition function has at most $`d`$ terms. A uniform finite temperature and bounded energy width therefore supply a valid $`\delta`$. This observation does not cover interacting Gibbs states: their initial correlations invalidate the independent-block preparation step.
+Indeed, the largest and smallest Boltzmann weights differ by at most $`e^{\beta W}`$, and the partition function has at most $`d`$ terms. A uniform finite temperature and bounded energy width therefore supply a valid $`\delta`$. For [commuting interacting Gibbs states](thermal-inputs.md), a positive hidden Markov representation gives block independence conditioned on an additional classical label.
 
 ## Arbitrary unitary gates
 

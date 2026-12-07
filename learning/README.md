@@ -1,6 +1,6 @@
 # Learning Quantum Markov Stability
 
-The project connects a microscopic preparation condition to a spatial information bound: uniformly full-rank product inputs and uniformly faithful local circuits of bounded depth and range produce exponential conditional mutual-information decay on a one-dimensional line. The learning route explains why ordinary endpoint correlations do not answer this question, how a fresh resource contracts retained conditional information, and how the physical circuit exposes a sequence of those resources.
+The project connects a microscopic preparation condition to a spatial information bound: uniformly full-rank product inputs and uniformly faithful local circuits of bounded depth and range produce exponential conditional mutual-information decay on a one-dimensional line. The [thermal extension](../science/thermal-inputs.md) shows why the same conclusion survives when the input is a commuting Gibbs chain, even with a final on-site reset. The learning route explains why ordinary endpoint correlations do not answer this question, how a fresh resource contracts retained conditional information, and how the physical circuit exposes a sequence of those resources.
 
 ## Start with the map and the worked bridge
 
@@ -28,6 +28,7 @@ Research papers cited for conditional Doeblin contraction, sequential chains, an
 | How can nonunitary gates be regrouped exactly? | [M17–M21](MILESTONES.md#m17) | [Causal regrouping](../science/circuit-regrouping.md) |
 | How does a local coefficient control arbitrary spatial cuts? | [M22–M26](MILESTONES.md#m22) | [Spatial decay](../science/spatial-decay.md) |
 | Which preparations illustrate the theorem and its limits? | [M27–M29](MILESTONES.md#m27) | [Examples and boundaries](../science/examples-and-limits.md) |
+| How does a correlated thermal state supply the local resource? | [M27](MILESTONES.md#m27), [M30](MILESTONES.md#m30) | [Thermal inputs](../science/thermal-inputs.md), [worked bridge](WILDE_BRIDGE.md#from-product-to-commuting-gibbs-inputs) |
 | What is inherited, and what do the finite calculations check? | [M30](MILESTONES.md#m30) | [Related work](../references/comparison.md), [verification](../verification/README.md) |
 
 For a direct specialist route, the [science overview](../science/README.md) connects the exact assumptions, proof components, and conclusions. The [verification guide](../verification/README.md) provides commands and explains how finite checks relate to the general analytical result.

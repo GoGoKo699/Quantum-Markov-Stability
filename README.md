@@ -1,10 +1,14 @@
 # Quantum Markov Stability
 
-**Uniformly full-rank product states retain finite Markov length under uniformly faithful local quantum circuits of bounded depth and range in one dimension.**
+**A finite-temperature Gibbs state of a one-dimensional commuting Hamiltonian retains finite Markov length under bounded-depth, uniformly faithful local quantum circuits.**
 
-Conditional mutual information measures the dependence between two regions after the intervening region is available. A shallow local circuit need not make this conditional dependence short ranged: rank-deficient product inputs can exhibit algebraic decay after arbitrarily weak channels. This repository proves a complementary stability theorem for uniformly full-rank product inputs, allowing coherent, nonunital and noncommuting gates. The exact setting and comparison are in the [model](science/model.md) and [related work](references/comparison.md).
+Conditional mutual information measures the dependence between two regions after the intervening region is available. A shallow local circuit need not make this conditional dependence short ranged: rank-deficient product inputs can exhibit algebraic decay after arbitrarily weak channels. The product-state theorem gives a complementary stability result under uniform spectral floors. A correlated-input extension now covers [commuting nearest-neighbor Gibbs states](science/thermal-inputs.md) at every fixed finite inverse temperature. The two results allow coherent, nonunital and noncommuting gates.
 
-## Main result
+## Interacting thermal inputs
+
+For bounded pairwise-commuting nearest-neighbor and on-site terms, the exponential bound holds after faithful overlapping local circuit layers, followed if desired by arbitrary one-site channels, including complete reset. The proof represents thermal sector weights by positive hidden Markov transitions, then prepares the conditional quantum bond states with local faithful maps. A joint information contraction discards the outgoing classical and quantum memory in one branch while preserving the marginal on the emitted conditioning sites. See the [thermal theorem](science/thermal-inputs.md) for the uniform bound and the role of faithfulness.
+
+## Product-state bound
 
 Consider an open or infinite chain with site dimension at most $`d\geq2`$, product input $`\bigotimes_x\omega_x`$ satisfying $`\omega_x\geq\delta I_x`$, and a circuit with depth at most $`D`$ and gate range at most $`r`$, where $`D,r\geq1`$. Gates in each layer have disjoint supports. Assume every local CPTP gate satisfies $`\Phi_g(I)\geq\alpha I`$, with $`0\lt \delta\leq1/d`$ and $`0\lt \alpha\leq1`$ uniform in position and system size.
 
@@ -35,7 +39,8 @@ The [attribution account](references/comparison.md) separates the inherited info
 
 | Question | Authoritative page |
 |---|---|
-| What is proved, and under which assumptions? | [Model and main result](science/model.md) |
+| What is proved for product preparations? | [Model and product-state result](science/model.md) |
+| How does the theorem extend to thermal interactions? | [Commuting Gibbs states and hidden memory](science/thermal-inputs.md) |
 | Why does a faithful resource contract conditional information? | [Resource contraction](science/contraction.md) |
 | How can nonunitary gates be regrouped without assuming they commute? | [Exact causal regrouping](science/circuit-regrouping.md) |
 | How does the construction cover arbitrary cuts and two-sided shields? | [Spatial decay](science/spatial-decay.md) |
@@ -47,7 +52,7 @@ The [science overview](science/README.md) gives the connected proof route. [llms
 
 ## Scope that matters
 
-The full-rank assumption is a property of the **preparation**, together with independence of the local input factors and gate environments. It is not a criterion on arbitrary output marginals. The theorem covers ordinary finite-dimensional tensor-product site algebras on a line. It does not establish stability for correlated interacting Gibbs inputs, postselected evolution, shared global randomness, unmodeled environment memory, periodic rings, higher dimensions or exact extensive continuous-time evolution.
+The theorems require uniform spectral floors on the preparation and independent gate environments. In the thermal theorem the preparation factors only after conditioning on hidden edge labels. The result treats finite-dimensional tensor-product sites on a line. Extensions to noncommuting Gibbs inputs, postselection, shared environments, periodic rings, higher dimensions and exact extensive continuous-time evolution require separate arguments.
 
 The result permits strong faithful dissipation. Examples include arbitrary unital gates, partial amplitude damping with a uniform damping bound below complete reset, sufficiently small arbitrary CPTP perturbations of the identity, and finite-time bounded local Lindblad gates used in a fixed-depth circuit. Their spectral floors are derived in [examples and boundaries](science/examples-and-limits.md).
 
@@ -60,9 +65,11 @@ The educational anchor is Mark M. Wilde, _Quantum Information Theory_, second ed
 ```bash
 python -m pip install -r verification/requirements.txt
 python verification/verify.py
+python verification/check_thermal_gibbs.py
+python verification/check_hidden_contraction.py
 ```
 
-The checks exercise conditioned resource contraction, structural circuit regrouping, exact finite channel/state comparisons, an analytical resource-chain example and spatial chain-rule inequalities. Deliberately invalid variants serve as negative controls. These computations probe the implementation and representative finite cases; the general result is the analytical proof under `science/`. See the [verification guide](verification/README.md) for outputs, tolerances and limits.
+The checks exercise conditioned resource contraction, structural circuit regrouping, exact finite channel/state comparisons, an analytical resource-chain example and spatial chain-rule inequalities. The thermal tests compare a finite entangled Gibbs state against the hidden construction and exercise the joint-memory bound with and without a trailing reset. The general results are proved under `science/`. See the [verification guide](verification/README.md) for outputs, tolerances and limits.
 
 ## Purpose and contact
 
