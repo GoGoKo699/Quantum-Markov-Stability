@@ -127,7 +127,7 @@ p_0=\delta^K\alpha^{KD}
 
 for arbitrarily large parameter values. That coefficient can be extremely small; ordinary floating-point subtraction can round $`1-p_0`$ to one. The theorem establishes a uniform finite Markov length under fixed positive floors, without asserting a sharp or practically useful value for the displayed bound.
 
-The checks do not cover periodic rings, higher-dimensional lattices, global shared gate randomness, postselection, correlated inputs, or an exact extensive continuous-time limit. Those cases are outside the stated model.
+The product-state verifier covers the finite one-dimensional model with product inputs, independent gate environments, and unconditional finite-depth circuits. The tests below exercise the correlated thermal preparation and its local contraction.
 
 See [audit.md](audit.md) for the mathematical boundary-case audit and its limitations.
 
